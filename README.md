@@ -74,6 +74,7 @@ Espaço para divulgação de projetos open-source brasileiros.
 | [KYA Brasil](https://github.com/celfons/kya-brasil)                                             | TypeScript           | [Site](https://kya-br-agents.marcelfons.workers.dev)                 |
 | [logos-bancos-br](https://github.com/rzmt/logos-bancos-br)                                       | TypeScript           | [Galeria](https://rzmt.github.io/logos-bancos-br/)                  |
 | [PixKit](https://github.com/victorvlr/pixkit)                                                    | TypeScript           |                                                                     |
+| [MercadoAberto](https://github.com/ricogermano/MercadoAberto)                                    | TypeScript           | [Site](https://mercadoabertobr.com.br)                              |
 | [Funny algorithms](https://github.com/ReciHub/FunnyAlgorithms)                                   | Múltiplas linguagens |                                                                     |
 | [DuzeruLinux](https://github.com/duzerulinux)                                                    | Múltiplas linguagens |                                                                     |
 | [OSINT Brazuca](https://github.com/osintbrazuca/osint-brazuca)                                   | Múltiplas linguagens |                                                                     |
